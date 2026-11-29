@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T02:33:16.041843",
+  "timestamp": "2026-11-29T11:25:37.275494",
   "events": [
     {
       "id": "Tyson_Fury_vs_Anthony_Joshua",
@@ -11,7 +11,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
@@ -31,18 +31,18 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-11-29T02:33:01.913Z",
+          "last_update": "2026-11-29T11:25:35.749Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Tyson Fury",
-                  "price": -150
+                  "price": -152
                 },
                 {
                   "name": "Anthony Joshua",
-                  "price": 131
+                  "price": 132
                 }
               ]
             }
@@ -51,7 +51,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
+          "last_update": "2026-11-29T11:25:32.676Z",
           "markets": [
             {
               "key": "h2h",
@@ -67,192 +67,6 @@
                 {
                   "name": "Anthony Joshua",
                   "price": 163
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "David_Jimenez_(RMA)_vs_Seigo_Yuri_Akui",
-      "sport_title": "Boxing",
-      "home_team": "David Jimenez (RMA)",
-      "away_team": "Seigo Yuri Akui",
-      "commence_time": "2026-11-29T10:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "David Jimenez (RMA)",
-                  "price": 120
-                },
-                {
-                  "name": "Seigo Yuri Akui",
-                  "price": -155
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-29T02:33:01.913Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "David Jimenez (RMA)",
-                  "price": 122
-                },
-                {
-                  "name": "Seigo Yuri Akui",
-                  "price": -146
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "David Jimenez (RMA)",
-                  "price": 115
-                },
-                {
-                  "name": "X",
-                  "price": 1500
-                },
-                {
-                  "name": "Seigo Yuri Akui",
-                  "price": -134
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betrivers",
-          "title": "Betrivers",
-          "last_update": "2026-11-29T02:33:15.158Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "David Jimenez (RMA)",
-                  "price": 108
-                },
-                {
-                  "name": "Seigo Yuri Akui",
-                  "price": -143
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "Kenshiro_Teraji_vs_Jassiel_Ramon_Amador_Gamez",
-      "sport_title": "Boxing",
-      "home_team": "Kenshiro Teraji",
-      "away_team": "Jassiel Ramon Amador Gamez",
-      "commence_time": "2026-11-29T11:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Kenshiro Teraji",
-                  "price": -1200
-                },
-                {
-                  "name": "Jassiel Ramon Amador Gamez",
-                  "price": 650
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-29T02:33:01.913Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Kenshiro Teraji",
-                  "price": -1064
-                },
-                {
-                  "name": "Jassiel Ramon Amador Gamez",
-                  "price": 675
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Kenshiro Teraji",
-                  "price": -770
-                },
-                {
-                  "name": "X",
-                  "price": 2000
-                },
-                {
-                  "name": "Jassiel Ramon Amador Gamez",
-                  "price": 550
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betrivers",
-          "title": "Betrivers",
-          "last_update": "2026-11-29T02:33:15.158Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Kenshiro Teraji",
-                  "price": -910
-                },
-                {
-                  "name": "Jassiel Ramon Amador Gamez",
-                  "price": 550
                 }
               ]
             }
@@ -270,18 +84,18 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Riku Masuda",
-                  "price": -220
+                  "price": -200
                 },
                 {
                   "name": "Seiya Tsutsumi",
-                  "price": 165
+                  "price": 150
                 }
               ]
             }
@@ -290,62 +104,18 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-11-29T02:33:01.913Z",
+          "last_update": "2026-11-29T11:25:35.749Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Riku Masuda",
-                  "price": -228
+                  "price": -239
                 },
                 {
                   "name": "Seiya Tsutsumi",
-                  "price": 188
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Riku Masuda",
-                  "price": -195
-                },
-                {
-                  "name": "X",
-                  "price": 1500
-                },
-                {
-                  "name": "Seiya Tsutsumi",
-                  "price": 163
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betrivers",
-          "title": "Betrivers",
-          "last_update": "2026-11-29T02:33:15.158Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Riku Masuda",
-                  "price": -210
-                },
-                {
-                  "name": "Seiya Tsutsumi",
-                  "price": 155
+                  "price": 196
                 }
               ]
             }
@@ -363,7 +133,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
@@ -392,7 +162,27 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Jack Massey",
+                  "price": 120
+                },
+                {
+                  "name": "Andrew Tabiti",
+                  "price": -155
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-29T11:25:35.749Z",
           "markets": [
             {
               "key": "h2h",
@@ -403,27 +193,7 @@
                 },
                 {
                   "name": "Andrew Tabiti",
-                  "price": -165
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-29T02:33:01.913Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Jack Massey",
-                  "price": 130
-                },
-                {
-                  "name": "Andrew Tabiti",
-                  "price": -155
+                  "price": -150
                 }
               ]
             }
@@ -441,7 +211,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
@@ -461,7 +231,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-11-29T02:33:01.913Z",
+          "last_update": "2026-11-29T11:25:35.749Z",
           "markets": [
             {
               "key": "h2h",
@@ -490,7 +260,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
@@ -519,18 +289,18 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Adam Azim",
-                  "price": -800
+                  "price": -900
                 },
                 {
                   "name": "Gabriel Valenzuela",
-                  "price": 475
+                  "price": 500
                 }
               ]
             }
@@ -548,7 +318,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
@@ -577,7 +347,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
@@ -606,7 +376,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
@@ -635,7 +405,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
@@ -664,7 +434,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
@@ -693,7 +463,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
@@ -722,7 +492,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
@@ -751,7 +521,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
@@ -780,7 +550,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
@@ -809,7 +579,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
@@ -838,7 +608,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-29T02:33:14.424Z",
+          "last_update": "2026-11-29T11:25:35.465Z",
           "markets": [
             {
               "key": "h2h",
@@ -858,18 +628,18 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-11-29T02:33:01.913Z",
+          "last_update": "2026-11-29T11:25:35.749Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Jake Paul",
-                  "price": -263
+                  "price": -270
                 },
                 {
                   "name": "Cedric Doumbe",
-                  "price": 214
+                  "price": 219
                 }
               ]
             }
@@ -878,7 +648,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
+          "last_update": "2026-11-29T11:25:32.676Z",
           "markets": [
             {
               "key": "h2h",
@@ -902,35 +672,6 @@
       ]
     },
     {
-      "id": "Mike_Tyson_vs_Floyd_Mayweather_Jr",
-      "sport_title": "Boxing",
-      "home_team": "Mike Tyson",
-      "away_team": "Floyd Mayweather Jr",
-      "commence_time": "2026-12-04T04:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-29T02:33:01.913Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Mike Tyson",
-                  "price": 553
-                },
-                {
-                  "name": "Floyd Mayweather Jr",
-                  "price": -847
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "Nelson_Hysa_vs_Agit_Kabayel",
       "sport_title": "Boxing",
       "home_team": "Nelson Hysa",
@@ -940,7 +681,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-11-29T02:33:01.913Z",
+          "last_update": "2026-11-29T11:25:35.749Z",
           "markets": [
             {
               "key": "h2h",
@@ -960,6 +701,93 @@
       ]
     },
     {
+      "id": "Jassiel_Amador_vs_Kenshiro_Teraji",
+      "sport_title": "Boxing",
+      "home_team": "Jassiel Amador",
+      "away_team": "Kenshiro Teraji",
+      "commence_time": "2026-11-29T10:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-29T11:25:35.749Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Jassiel Amador",
+                  "price": 689
+                },
+                {
+                  "name": "Kenshiro Teraji",
+                  "price": -1096
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Mike_Tyson_vs_Floyd_Mayweather_Jr",
+      "sport_title": "Boxing",
+      "home_team": "Mike Tyson",
+      "away_team": "Floyd Mayweather Jr",
+      "commence_time": "2026-12-04T04:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-29T11:25:35.749Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Mike Tyson",
+                  "price": 522
+                },
+                {
+                  "name": "Floyd Mayweather Jr",
+                  "price": -784
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Seigo_Yuri_Akui_vs_David_Jimenez",
+      "sport_title": "Boxing",
+      "home_team": "Seigo Yuri Akui",
+      "away_team": "David Jimenez",
+      "commence_time": "2026-11-29T08:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-29T11:25:35.749Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Seigo Yuri Akui",
+                  "price": -125
+                },
+                {
+                  "name": "David Jimenez",
+                  "price": 105
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "Deontay_Wilder_vs_Martin_Bakole",
       "sport_title": "Boxing",
       "home_team": "Deontay Wilder",
@@ -969,7 +797,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
+          "last_update": "2026-11-29T11:25:32.676Z",
           "markets": [
             {
               "key": "h2h",
@@ -1002,7 +830,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
+          "last_update": "2026-11-29T11:25:32.676Z",
           "markets": [
             {
               "key": "h2h",
@@ -1026,7 +854,7 @@
         {
           "key": "betrivers",
           "title": "Betrivers",
-          "last_update": "2026-11-29T02:33:15.158Z",
+          "last_update": "2026-11-29T11:24:55.368Z",
           "markets": [
             {
               "key": "h2h",
@@ -1055,7 +883,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
+          "last_update": "2026-11-29T11:25:32.676Z",
           "markets": [
             {
               "key": "h2h",
@@ -1088,7 +916,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
+          "last_update": "2026-11-29T11:25:32.676Z",
           "markets": [
             {
               "key": "h2h",
@@ -1121,7 +949,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
+          "last_update": "2026-11-29T11:25:32.676Z",
           "markets": [
             {
               "key": "h2h",
@@ -1154,7 +982,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
+          "last_update": "2026-11-29T11:25:32.676Z",
           "markets": [
             {
               "key": "h2h",
@@ -1187,7 +1015,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
+          "last_update": "2026-11-29T11:25:32.676Z",
           "markets": [
             {
               "key": "h2h",
@@ -1220,7 +1048,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
+          "last_update": "2026-11-29T11:25:32.676Z",
           "markets": [
             {
               "key": "h2h",
@@ -1253,7 +1081,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
+          "last_update": "2026-11-29T11:25:32.676Z",
           "markets": [
             {
               "key": "h2h",
@@ -1286,7 +1114,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
+          "last_update": "2026-11-29T11:25:32.676Z",
           "markets": [
             {
               "key": "h2h",
@@ -1319,7 +1147,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
+          "last_update": "2026-11-29T11:25:32.676Z",
           "markets": [
             {
               "key": "h2h",
@@ -1352,7 +1180,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
+          "last_update": "2026-11-29T11:25:32.676Z",
           "markets": [
             {
               "key": "h2h",
@@ -1385,7 +1213,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
+          "last_update": "2026-11-29T11:25:32.676Z",
           "markets": [
             {
               "key": "h2h",
@@ -1418,7 +1246,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-29T02:33:08.514Z",
+          "last_update": "2026-11-29T11:25:32.676Z",
           "markets": [
             {
               "key": "h2h",
@@ -1442,7 +1270,7 @@
         {
           "key": "betrivers",
           "title": "Betrivers",
-          "last_update": "2026-11-29T02:33:15.158Z",
+          "last_update": "2026-11-29T11:24:55.368Z",
           "markets": [
             {
               "key": "h2h",
