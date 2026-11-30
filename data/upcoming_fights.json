@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T10:57:36.042720",
+  "timestamp": "2026-11-30T23:56:40.625905",
   "events": [
     {
       "id": "Tyson_Fury_vs_Anthony_Joshua",
@@ -11,18 +11,18 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
+          "last_update": "2026-11-30T23:56:32.182Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Tyson Fury",
-                  "price": -180
+                  "price": -165
                 },
                 {
                   "name": "Anthony Joshua",
-                  "price": 150
+                  "price": 135
                 }
               ]
             }
@@ -31,7 +31,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-11-30T10:57:32.853Z",
+          "last_update": "2026-11-30T23:56:30.238Z",
           "markets": [
             {
               "key": "h2h",
@@ -51,7 +51,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -71,6 +71,113 @@
               ]
             }
           ]
+        },
+        {
+          "key": "betrivers",
+          "title": "Betrivers",
+          "last_update": "2026-11-30T23:56:11.583Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Tyson Fury",
+                  "price": -200
+                },
+                {
+                  "name": "Anthony Joshua",
+                  "price": 160
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Max_McIntyre_vs_Francis_Waitai",
+      "sport_title": "Boxing",
+      "home_team": "Max McIntyre",
+      "away_team": "Francis Waitai",
+      "commence_time": "2026-12-04T11:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Max McIntyre",
+                  "price": -1400
+                },
+                {
+                  "name": "Francis Waitai",
+                  "price": 700
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Ryan_Rozicki_vs_Gaetan_Ntambwe",
+      "sport_title": "Boxing",
+      "home_team": "Ryan Rozicki",
+      "away_team": "Gaetan Ntambwe",
+      "commence_time": "2026-12-04T13:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Ryan Rozicki",
+                  "price": -1400
+                },
+                {
+                  "name": "Gaetan Ntambwe",
+                  "price": 700
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Vladyslav_Sirenko_vs_Charles_Martin",
+      "sport_title": "Boxing",
+      "home_team": "Vladyslav Sirenko",
+      "away_team": "Charles Martin",
+      "commence_time": "2026-12-04T13:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Vladyslav Sirenko",
+                  "price": -350
+                },
+                {
+                  "name": "Charles Martin",
+                  "price": 250
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -84,18 +191,18 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
+          "last_update": "2026-11-30T23:56:32.182Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Jack Massey",
-                  "price": 110
+                  "price": 120
                 },
                 {
                   "name": "Andrew Tabiti",
-                  "price": -145
+                  "price": -155
                 }
               ]
             }
@@ -104,7 +211,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-11-30T10:57:32.853Z",
+          "last_update": "2026-11-30T23:56:30.238Z",
           "markets": [
             {
               "key": "h2h",
@@ -133,18 +240,18 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
+          "last_update": "2026-11-30T23:56:32.182Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Zak Chelli",
-                  "price": -150
+                  "price": -155
                 },
                 {
                   "name": "Jesse Hart",
-                  "price": 115
+                  "price": 120
                 }
               ]
             }
@@ -153,7 +260,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-11-30T10:57:32.853Z",
+          "last_update": "2026-11-30T23:56:30.238Z",
           "markets": [
             {
               "key": "h2h",
@@ -182,7 +289,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
+          "last_update": "2026-11-30T23:56:32.182Z",
           "markets": [
             {
               "key": "h2h",
@@ -202,6 +309,59 @@
       ]
     },
     {
+      "id": "Elliot_Whale_vs_Bobby_Faulkner",
+      "sport_title": "Boxing",
+      "home_team": "Elliot Whale",
+      "away_team": "Bobby Faulkner",
+      "commence_time": "2026-12-04T20:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Elliot Whale",
+                  "price": -350
+                },
+                {
+                  "name": "Bobby Faulkner",
+                  "price": 250
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-11-30T23:56:31.594Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Elliot Whale",
+                  "price": -345
+                },
+                {
+                  "name": "X",
+                  "price": 1700
+                },
+                {
+                  "name": "Bobby Faulkner",
+                  "price": 275
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "Adam_Azim_vs_Gabriel_Valenzuela",
       "sport_title": "Boxing",
       "home_team": "Adam Azim",
@@ -211,18 +371,18 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
+          "last_update": "2026-11-30T23:56:32.182Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Adam Azim",
-                  "price": -900
+                  "price": -1200
                 },
                 {
                   "name": "Gabriel Valenzuela",
-                  "price": 500
+                  "price": 650
                 }
               ]
             }
@@ -231,7 +391,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -264,18 +424,18 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
+          "last_update": "2026-11-30T23:56:32.182Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Francesca Hennessy",
-                  "price": -350
+                  "price": -375
                 },
                 {
                   "name": "Johanna Wonyou",
-                  "price": 250
+                  "price": 260
                 }
               ]
             }
@@ -284,7 +444,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -308,27 +468,27 @@
       ]
     },
     {
-      "id": "Nikita_Tszyu_vs_Roberto_Valenzuela_Jr",
+      "id": "Tiah_Mai_Ayton_vs_Tori_Ellis_Willetts",
       "sport_title": "Boxing",
-      "home_team": "Nikita Tszyu",
-      "away_team": "Roberto Valenzuela Jr",
-      "commence_time": "2026-12-06T03:00:00.000Z",
+      "home_team": "Tiah Mai Ayton",
+      "away_team": "Tori Ellis Willetts",
+      "commence_time": "2026-12-05T21:00:00.000Z",
       "bookmakers": [
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
+          "last_update": "2026-11-30T23:56:32.182Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Nikita Tszyu",
-                  "price": -600
+                  "name": "Tiah Mai Ayton",
+                  "price": -2500
                 },
                 {
-                  "name": "Roberto Valenzuela Jr",
-                  "price": 375
+                  "name": "Tori Ellis Willetts",
+                  "price": 1000
                 }
               ]
             }
@@ -337,7 +497,113 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Tiah Mai Ayton",
+                  "price": -2000
+                },
+                {
+                  "name": "X",
+                  "price": 2000
+                },
+                {
+                  "name": "Tori Ellis Willetts",
+                  "price": 1200
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Conah_Walker_vs_Alexis_Rocha",
+      "sport_title": "Boxing",
+      "home_team": "Conah Walker",
+      "away_team": "Alexis Rocha",
+      "commence_time": "2026-12-05T23:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Conah Walker",
+                  "price": 180
+                },
+                {
+                  "name": "Alexis Rocha",
+                  "price": -240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-11-30T23:56:31.594Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Conah Walker",
+                  "price": 215
+                },
+                {
+                  "name": "X",
+                  "price": 1500
+                },
+                {
+                  "name": "Alexis Rocha",
+                  "price": -265
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Nikita_Tszyu_vs_Roberto_Valenzuela_Jr",
+      "sport_title": "Boxing",
+      "home_team": "Nikita Tszyu",
+      "away_team": "Roberto Valenzuela Jr",
+      "commence_time": "2026-12-05T23:30:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Nikita Tszyu",
+                  "price": -650
+                },
+                {
+                  "name": "Roberto Valenzuela Jr",
+                  "price": 400
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -361,80 +627,27 @@
       ]
     },
     {
-      "id": "David_Benavidez_vs_Michal_Cieslak",
-      "sport_title": "Boxing",
-      "home_team": "David Benavidez",
-      "away_team": "Michal Cieslak",
-      "commence_time": "2026-12-06T04:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "David Benavidez",
-                  "price": -1800
-                },
-                {
-                  "name": "Michal Cieslak",
-                  "price": 800
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "David Benavidez",
-                  "price": -2500
-                },
-                {
-                  "name": "X",
-                  "price": 2400
-                },
-                {
-                  "name": "Michal Cieslak",
-                  "price": 850
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "Emiliano_Vargas_vs_Omar_Juarez",
       "sport_title": "Boxing",
       "home_team": "Emiliano Vargas",
       "away_team": "Omar Juarez",
-      "commence_time": "2026-12-06T04:00:00.000Z",
+      "commence_time": "2026-12-06T00:30:00.000Z",
       "bookmakers": [
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
+          "last_update": "2026-11-30T23:56:32.182Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Emiliano Vargas",
-                  "price": -1400
+                  "price": -1200
                 },
                 {
                   "name": "Omar Juarez",
-                  "price": 700
+                  "price": 650
                 }
               ]
             }
@@ -443,7 +656,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -467,6 +680,141 @@
       ]
     },
     {
+      "id": "Vergil_Ortiz_vs_Brian_Mendoza",
+      "sport_title": "Boxing",
+      "home_team": "Vergil Ortiz",
+      "away_team": "Brian Mendoza",
+      "commence_time": "2026-12-06T03:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Vergil Ortiz Jr",
+                  "price": -1400
+                },
+                {
+                  "name": "Brian Mendoza",
+                  "price": 700
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-11-30T23:56:31.594Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Vergil Ortiz Jr",
+                  "price": -2500
+                },
+                {
+                  "name": "X",
+                  "price": 2400
+                },
+                {
+                  "name": "Brian Mendoza",
+                  "price": 850
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Litzy_Adilene_Vazquez_vs_Stephanie_Pineiro_Aquino",
+      "sport_title": "Boxing",
+      "home_team": "Litzy Adilene Vazquez",
+      "away_team": "Stephanie Pineiro Aquino",
+      "commence_time": "2026-12-06T03:40:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Litzy Adilene Vazquez",
+                  "price": 475
+                },
+                {
+                  "name": "Stephanie Pineiro Aquino",
+                  "price": -800
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "David_Benavidez_vs_Michal_Cieslak",
+      "sport_title": "Boxing",
+      "home_team": "David Benavidez",
+      "away_team": "Michal Cieslak",
+      "commence_time": "2026-12-06T04:15:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "David Benavidez",
+                  "price": -1800
+                },
+                {
+                  "name": "Michal Cieslak",
+                  "price": 800
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-11-30T23:56:31.594Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "David Benavidez",
+                  "price": -2500
+                },
+                {
+                  "name": "X",
+                  "price": 2400
+                },
+                {
+                  "name": "Michal Cieslak",
+                  "price": 850
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "Damazion_Vanhouter_vs_Michael_Essomba",
       "sport_title": "Boxing",
       "home_team": "Damazion Vanhouter",
@@ -476,7 +824,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
+          "last_update": "2026-11-30T23:56:32.182Z",
           "markets": [
             {
               "key": "h2h",
@@ -496,27 +844,109 @@
       ]
     },
     {
-      "id": "Martin_Bakole_vs_Solomon_Adebayo",
+      "id": "Joe_Cordina_vs_Mauricio_Lara",
       "sport_title": "Boxing",
-      "home_team": "Martin Bakole",
-      "away_team": "Solomon Adebayo",
-      "commence_time": "2026-12-12T00:10:00.000Z",
+      "home_team": "Joe Cordina",
+      "away_team": "Mauricio Lara",
+      "commence_time": "2026-12-12T00:00:00.000Z",
       "bookmakers": [
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
+          "last_update": "2026-11-30T23:56:32.182Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Martin Bakole",
-                  "price": -1600
+                  "name": "Joe Cordina",
+                  "price": -260
                 },
                 {
-                  "name": "Solomon Adebayo",
-                  "price": 750
+                  "name": "Mauricio Lara",
+                  "price": 190
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Deontay_Wilder_vs_Martin_Bakole",
+      "sport_title": "Boxing",
+      "home_team": "Deontay Wilder",
+      "away_team": "Martin Bakole",
+      "commence_time": "2026-12-12T01:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Deontay Wilder",
+                  "price": 160
+                },
+                {
+                  "name": "Martin Bakole",
+                  "price": -210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-11-30T23:56:31.594Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Deontay Wilder",
+                  "price": 185
+                },
+                {
+                  "name": "X",
+                  "price": 1800
+                },
+                {
+                  "name": "Martin Bakole",
+                  "price": -230
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Moses_Jolly_vs_Igor_Macedo",
+      "sport_title": "Boxing",
+      "home_team": "Moses Jolly",
+      "away_team": "Igor Macedo",
+      "commence_time": "2026-12-12T11:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Moses Jolly",
+                  "price": -115
+                },
+                {
+                  "name": "Igor Macedo",
+                  "price": -115
                 }
               ]
             }
@@ -534,7 +964,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
+          "last_update": "2026-11-30T23:56:32.182Z",
           "markets": [
             {
               "key": "h2h",
@@ -554,6 +984,122 @@
       ]
     },
     {
+      "id": "Ishmael_Davis_vs_Junaid_Bostan",
+      "sport_title": "Boxing",
+      "home_team": "Ishmael Davis",
+      "away_team": "Junaid Bostan",
+      "commence_time": "2026-12-12T19:40:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Ishmael Davis",
+                  "price": -170
+                },
+                {
+                  "name": "Junaid Bostan",
+                  "price": 130
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Josh_Padley_vs_Moussa_Gholam",
+      "sport_title": "Boxing",
+      "home_team": "Josh Padley",
+      "away_team": "Moussa Gholam",
+      "commence_time": "2026-12-12T20:30:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Josh Padley",
+                  "price": 175
+                },
+                {
+                  "name": "Moussa Gholam",
+                  "price": -230
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Michel_Soro_vs_George_Liddard",
+      "sport_title": "Boxing",
+      "home_team": "Michel Soro",
+      "away_team": "George Liddard",
+      "commence_time": "2026-12-12T21:30:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Michel Soro",
+                  "price": 350
+                },
+                {
+                  "name": "George Liddard",
+                  "price": -550
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Elnur_Samedov_vs_Liam_Wilson",
+      "sport_title": "Boxing",
+      "home_team": "Elnur Samedov",
+      "away_team": "Liam Wilson",
+      "commence_time": "2026-12-13T02:30:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Elnur Samedov",
+                  "price": -125
+                },
+                {
+                  "name": "Liam Wilson",
+                  "price": -105
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "Jermell_Charlo_vs_Brock_Jarvis",
       "sport_title": "Boxing",
       "home_team": "Jermell Charlo",
@@ -563,7 +1109,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
+          "last_update": "2026-11-30T23:56:32.182Z",
           "markets": [
             {
               "key": "h2h",
@@ -592,7 +1138,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
+          "last_update": "2026-11-30T23:56:32.182Z",
           "markets": [
             {
               "key": "h2h",
@@ -612,6 +1158,108 @@
       ]
     },
     {
+      "id": "Anthony_Cacace_vs_Nick_Ball",
+      "sport_title": "Boxing",
+      "home_team": "Anthony Cacace",
+      "away_team": "Nick Ball",
+      "commence_time": "2026-12-19T23:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Anthony Cacace",
+                  "price": -190
+                },
+                {
+                  "name": "Nick Ball",
+                  "price": 145
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-11-30T23:56:31.594Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Anthony Cacace",
+                  "price": -225
+                },
+                {
+                  "name": "X",
+                  "price": 1500
+                },
+                {
+                  "name": "Nick Ball",
+                  "price": 188
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betrivers",
+          "title": "Betrivers",
+          "last_update": "2026-11-30T23:56:11.583Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Anthony Cacace",
+                  "price": -245
+                },
+                {
+                  "name": "Nick Ball",
+                  "price": 180
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Brian_Norman_Jr_vs_Abel_Ramos",
+      "sport_title": "Boxing",
+      "home_team": "Brian Norman Jr",
+      "away_team": "Abel Ramos",
+      "commence_time": "2026-12-20T03:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-11-30T23:56:32.182Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Brian Norman Jr",
+                  "price": -700
+                },
+                {
+                  "name": "Abel Ramos",
+                  "price": 425
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "Devin_Haney_vs_Liam_Paro",
       "sport_title": "Boxing",
       "home_team": "Devin Haney",
@@ -621,7 +1269,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
+          "last_update": "2026-11-30T23:56:32.182Z",
           "markets": [
             {
               "key": "h2h",
@@ -650,7 +1298,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
+          "last_update": "2026-11-30T23:56:32.182Z",
           "markets": [
             {
               "key": "h2h",
@@ -674,23 +1322,23 @@
       "sport_title": "Boxing",
       "home_team": "Jake Paul",
       "away_team": "Cedric Doumbe",
-      "commence_time": "2026-12-25T04:00:00.000Z",
+      "commence_time": "2026-12-24T21:00:00.000Z",
       "bookmakers": [
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-11-30T10:57:29.626Z",
+          "last_update": "2026-11-30T23:56:32.182Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Jake Paul",
-                  "price": -250
+                  "price": -285
                 },
                 {
                   "name": "Cedric Doumbe",
-                  "price": 185
+                  "price": 210
                 }
               ]
             }
@@ -699,7 +1347,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-11-30T10:57:32.853Z",
+          "last_update": "2026-11-30T23:56:30.238Z",
           "markets": [
             {
               "key": "h2h",
@@ -719,7 +1367,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -752,7 +1400,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-11-30T10:57:32.853Z",
+          "last_update": "2026-11-30T23:56:30.238Z",
           "markets": [
             {
               "key": "h2h",
@@ -772,191 +1420,6 @@
       ]
     },
     {
-      "id": "Tiah-Mai_Ayton_vs_Tori-Ellis_Willetts",
-      "sport_title": "Boxing",
-      "home_team": "Tiah-Mai Ayton",
-      "away_team": "Tori-Ellis Willetts",
-      "commence_time": "2026-12-05T17:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Tiah-Mai Ayton",
-                  "price": -2000
-                },
-                {
-                  "name": "X",
-                  "price": 2000
-                },
-                {
-                  "name": "Tori-Ellis Willetts",
-                  "price": 1200
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "Conah_Walker_vs_Alexis_Rocha",
-      "sport_title": "Boxing",
-      "home_team": "Conah Walker",
-      "away_team": "Alexis Rocha",
-      "commence_time": "2026-12-05T17:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Conah Walker",
-                  "price": 215
-                },
-                {
-                  "name": "X",
-                  "price": 1500
-                },
-                {
-                  "name": "Alexis Rocha",
-                  "price": -265
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "Vergil_Ortiz_Jr_vs_Brian_Mendoza",
-      "sport_title": "Boxing",
-      "home_team": "Vergil Ortiz Jr",
-      "away_team": "Brian Mendoza",
-      "commence_time": "2026-12-05T21:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Vergil Ortiz Jr",
-                  "price": -2500
-                },
-                {
-                  "name": "X",
-                  "price": 2400
-                },
-                {
-                  "name": "Brian Mendoza",
-                  "price": 850
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "Deontay_Wilder_vs_Martin_Bakole",
-      "sport_title": "Boxing",
-      "home_team": "Deontay Wilder",
-      "away_team": "Martin Bakole",
-      "commence_time": "2026-12-11T20:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Deontay Wilder",
-                  "price": 185
-                },
-                {
-                  "name": "X",
-                  "price": 1800
-                },
-                {
-                  "name": "Martin Bakole",
-                  "price": -230
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "Anthony_Cacace_vs_Nick_Ball",
-      "sport_title": "Boxing",
-      "home_team": "Anthony Cacace",
-      "away_team": "Nick Ball",
-      "commence_time": "2026-12-19T23:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Anthony Cacace",
-                  "price": -225
-                },
-                {
-                  "name": "X",
-                  "price": 1500
-                },
-                {
-                  "name": "Nick Ball",
-                  "price": 188
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betrivers",
-          "title": "Betrivers",
-          "last_update": "2026-11-30T10:56:11.748Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Anthony Cacace",
-                  "price": -245
-                },
-                {
-                  "name": "Nick Ball",
-                  "price": 180
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "Daniel_Dubois_vs_Tyson_Fury",
       "sport_title": "Boxing",
       "home_team": "Daniel Dubois",
@@ -966,7 +1429,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -999,7 +1462,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -1032,7 +1495,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -1065,7 +1528,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -1098,7 +1561,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -1131,7 +1594,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -1164,7 +1627,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -1197,7 +1660,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -1230,7 +1693,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -1263,7 +1726,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -1296,7 +1759,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -1329,7 +1792,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-11-30T10:57:21.096Z",
+          "last_update": "2026-11-30T23:56:31.594Z",
           "markets": [
             {
               "key": "h2h",
@@ -1353,7 +1816,7 @@
         {
           "key": "betrivers",
           "title": "Betrivers",
-          "last_update": "2026-11-30T10:56:11.748Z",
+          "last_update": "2026-11-30T23:56:11.583Z",
           "markets": [
             {
               "key": "h2h",
