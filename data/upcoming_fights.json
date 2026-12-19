@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T15:59:21.517546",
+  "timestamp": "2026-12-19T19:40:29.852062",
   "events": [
     {
       "id": "Devin_Haney_vs_Liam_Paro",
@@ -11,7 +11,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
@@ -31,18 +31,18 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-19T15:59:16.210Z",
+          "last_update": "2026-12-19T19:40:25.113Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Devin Haney",
-                  "price": -1536
+                  "price": -1251
                 },
                 {
                   "name": "Liam Paro",
-                  "price": 819
+                  "price": 722
                 }
               ]
             }
@@ -51,7 +51,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -75,7 +75,7 @@
         {
           "key": "betrivers",
           "title": "Betrivers",
-          "last_update": "2026-12-19T15:59:20.585Z",
+          "last_update": "2026-12-19T19:40:01.510Z",
           "markets": [
             {
               "key": "h2h",
@@ -99,192 +99,22 @@
       "sport_title": "Boxing",
       "home_team": "Steven Cairns",
       "away_team": "Josh Blenkiron",
-      "commence_time": "2026-12-19T18:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Steven Cairns",
-                  "price": -1600
-                },
-                {
-                  "name": "Josh Blenkiron",
-                  "price": 750
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Steven Cairns",
-                  "price": -1430
-                },
-                {
-                  "name": "X",
-                  "price": 2400
-                },
-                {
-                  "name": "Josh Blenkiron",
-                  "price": 900
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "Reese_Lynch_vs_Paddy_Walsh",
-      "sport_title": "Boxing",
-      "home_team": "Reese Lynch",
-      "away_team": "Paddy Walsh",
-      "commence_time": "2026-12-19T19:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Reese Lynch",
-                  "price": -900
-                },
-                {
-                  "name": "Paddy Walsh",
-                  "price": 500
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-12-19T15:59:16.210Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Reese Lynch",
-                  "price": -815
-                },
-                {
-                  "name": "Paddy Walsh",
-                  "price": 556
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Reese Lynch",
-                  "price": -670
-                },
-                {
-                  "name": "X",
-                  "price": 1700
-                },
-                {
-                  "name": "Paddy Walsh",
-                  "price": 525
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "Henry_Turner_vs_Tyrone_McKenna",
-      "sport_title": "Boxing",
-      "home_team": "Henry Turner",
-      "away_team": "Tyrone McKenna",
       "commence_time": "2026-12-19T20:00:00.000Z",
       "bookmakers": [
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Henry Turner",
-                  "price": -2000
+                  "name": "Steven Cairns",
+                  "price": -1800
                 },
                 {
-                  "name": "Tyrone McKenna",
-                  "price": 900
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-12-19T15:59:16.210Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Henry Turner",
-                  "price": -1614
-                },
-                {
-                  "name": "Tyrone McKenna",
-                  "price": 886
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Henry Turner",
-                  "price": -1430
-                },
-                {
-                  "name": "X",
-                  "price": 2200
-                },
-                {
-                  "name": "Tyrone McKenna",
+                  "name": "Josh Blenkiron",
                   "price": 800
                 }
               ]
@@ -303,18 +133,18 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Lewis Crocker",
-                  "price": -600
+                  "price": -700
                 },
                 {
                   "name": "Owen Cooper",
-                  "price": 375
+                  "price": 425
                 }
               ]
             }
@@ -323,18 +153,18 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-19T15:59:16.210Z",
+          "last_update": "2026-12-19T19:40:25.113Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Lewis Crocker",
-                  "price": -480
+                  "price": -550
                 },
                 {
                   "name": "Owen Cooper",
-                  "price": 364
+                  "price": 408
                 }
               ]
             }
@@ -343,7 +173,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -376,7 +206,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
@@ -396,18 +226,18 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-19T15:59:16.210Z",
+          "last_update": "2026-12-19T19:40:25.113Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Anthony Cacace",
-                  "price": -163
+                  "price": -165
                 },
                 {
                   "name": "Nick Ball",
-                  "price": 136
+                  "price": 138
                 }
               ]
             }
@@ -416,14 +246,14 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Anthony Cacace",
-                  "price": -210
+                  "price": -195
                 },
                 {
                   "name": "X",
@@ -431,7 +261,7 @@
                 },
                 {
                   "name": "Nick Ball",
-                  "price": 170
+                  "price": 155
                 }
               ]
             }
@@ -440,18 +270,18 @@
         {
           "key": "betrivers",
           "title": "Betrivers",
-          "last_update": "2026-12-19T15:59:20.585Z",
+          "last_update": "2026-12-19T19:40:01.510Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Anthony Cacace",
-                  "price": -225
+                  "price": -205
                 },
                 {
                   "name": "Nick Ball",
-                  "price": 165
+                  "price": 150
                 }
               ]
             }
@@ -469,18 +299,18 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Delante Johnson",
-                  "price": -1400
+                  "price": -1000
                 },
                 {
                   "name": "Julio Luna Avila",
-                  "price": 700
+                  "price": 550
                 }
               ]
             }
@@ -489,18 +319,18 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-19T15:59:16.210Z",
+          "last_update": "2026-12-19T19:40:25.113Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Delante Johnson",
-                  "price": -1385
+                  "price": -876
                 },
                 {
                   "name": "Julio Luna Avila",
-                  "price": 770
+                  "price": 567
                 }
               ]
             }
@@ -509,7 +339,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -533,6 +363,35 @@
       ]
     },
     {
+      "id": "Jesus_Alejandro_Ramos_vs_Francis_Hogan",
+      "sport_title": "Boxing",
+      "home_team": "Jesus Alejandro Ramos",
+      "away_team": "Francis Hogan",
+      "commence_time": "2026-12-20T02:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-12-19T19:40:27.597Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Jesus Alejandro Ramos",
+                  "price": -1600
+                },
+                {
+                  "name": "Francis Hogan",
+                  "price": 750
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "Brian_Norman_Jr_vs_Abel_Ramos",
       "sport_title": "Boxing",
       "home_team": "Brian Norman Jr",
@@ -542,18 +401,18 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Brian Norman Jr",
-                  "price": -650
+                  "price": -700
                 },
                 {
                   "name": "Abel Ramos",
-                  "price": 400
+                  "price": 425
                 }
               ]
             }
@@ -562,18 +421,18 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-19T15:59:16.210Z",
+          "last_update": "2026-12-19T19:40:25.113Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Brian Norman Jr",
-                  "price": -622
+                  "price": -578
                 },
                 {
                   "name": "Abel Ramos",
-                  "price": 451
+                  "price": 425
                 }
               ]
             }
@@ -582,7 +441,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -606,7 +465,7 @@
         {
           "key": "betrivers",
           "title": "Betrivers",
-          "last_update": "2026-12-19T15:59:20.585Z",
+          "last_update": "2026-12-19T19:40:01.510Z",
           "markets": [
             {
               "key": "h2h",
@@ -626,56 +485,27 @@
       ]
     },
     {
-      "id": "Jesus_Alejandro_Ramos_vs_Francis_Hogan",
-      "sport_title": "Boxing",
-      "home_team": "Jesus Alejandro Ramos",
-      "away_team": "Francis Hogan",
-      "commence_time": "2026-12-20T03:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Jesus Alejandro Ramos",
-                  "price": -1600
-                },
-                {
-                  "name": "Francis Hogan",
-                  "price": 750
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "Abu_Kamoko_vs_Abdul_Aziz_Quartey",
       "sport_title": "Boxing",
       "home_team": "Abu Kamoko",
       "away_team": "Abdul Aziz Quartey",
-      "commence_time": "2026-12-20T17:00:00.000Z",
+      "commence_time": "2026-12-20T15:30:00.000Z",
       "bookmakers": [
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Abu Kamoko",
-                  "price": -1800
+                  "price": -1100
                 },
                 {
                   "name": "Abdul Aziz Quartey",
-                  "price": 800
+                  "price": 600
                 }
               ]
             }
@@ -684,7 +514,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -717,7 +547,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
@@ -737,7 +567,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-19T15:59:16.210Z",
+          "last_update": "2026-12-19T19:40:25.113Z",
           "markets": [
             {
               "key": "h2h",
@@ -757,7 +587,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -790,7 +620,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
@@ -810,7 +640,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-19T15:59:16.210Z",
+          "last_update": "2026-12-19T19:40:25.113Z",
           "markets": [
             {
               "key": "h2h",
@@ -830,7 +660,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -854,7 +684,7 @@
         {
           "key": "betrivers",
           "title": "Betrivers",
-          "last_update": "2026-12-19T15:59:20.585Z",
+          "last_update": "2026-12-19T19:40:01.510Z",
           "markets": [
             {
               "key": "h2h",
@@ -883,7 +713,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
@@ -903,7 +733,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-19T15:59:16.210Z",
+          "last_update": "2026-12-19T19:40:25.113Z",
           "markets": [
             {
               "key": "h2h",
@@ -923,7 +753,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -956,7 +786,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
@@ -976,7 +806,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-19T15:59:16.210Z",
+          "last_update": "2026-12-19T19:40:25.113Z",
           "markets": [
             {
               "key": "h2h",
@@ -996,7 +826,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -1029,18 +859,18 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Jarrell Miller",
-                  "price": -350
+                  "price": -325
                 },
                 {
                   "name": "Tony Yoka",
-                  "price": 250
+                  "price": 230
                 }
               ]
             }
@@ -1049,18 +879,18 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-19T15:59:16.210Z",
+          "last_update": "2026-12-19T19:40:25.113Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Jarrell Miller",
-                  "price": -304
+                  "price": -296
                 },
                 {
                   "name": "Tony Yoka",
-                  "price": 244
+                  "price": 238
                 }
               ]
             }
@@ -1069,7 +899,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -1102,7 +932,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
@@ -1131,7 +961,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
@@ -1160,7 +990,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
@@ -1189,7 +1019,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
@@ -1209,7 +1039,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-19T15:59:16.210Z",
+          "last_update": "2026-12-19T19:40:25.113Z",
           "markets": [
             {
               "key": "h2h",
@@ -1221,30 +1051,6 @@
                 {
                   "name": "Jimi Manuwa",
                   "price": 219
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Alistair Overeem",
-                  "price": -305
-                },
-                {
-                  "name": "X",
-                  "price": 2400
-                },
-                {
-                  "name": "Jimi Manuwa",
-                  "price": 230
                 }
               ]
             }
@@ -1262,7 +1068,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
@@ -1282,7 +1088,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-19T15:59:16.210Z",
+          "last_update": "2026-12-19T19:40:25.113Z",
           "markets": [
             {
               "key": "h2h",
@@ -1302,7 +1108,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -1326,7 +1132,7 @@
         {
           "key": "betrivers",
           "title": "Betrivers",
-          "last_update": "2026-12-19T15:59:20.585Z",
+          "last_update": "2026-12-19T19:40:01.510Z",
           "markets": [
             {
               "key": "h2h",
@@ -1355,7 +1161,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
@@ -1384,7 +1190,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
@@ -1404,7 +1210,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -1437,7 +1243,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
@@ -1457,7 +1263,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-19T15:59:16.210Z",
+          "last_update": "2026-12-19T19:40:25.113Z",
           "markets": [
             {
               "key": "h2h",
@@ -1477,7 +1283,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -1510,7 +1316,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
@@ -1539,7 +1345,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-19T15:59:14.008Z",
+          "last_update": "2026-12-19T19:40:27.597Z",
           "markets": [
             {
               "key": "h2h",
@@ -1568,7 +1374,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-19T15:59:16.210Z",
+          "last_update": "2026-12-19T19:40:25.113Z",
           "markets": [
             {
               "key": "h2h",
@@ -1588,6 +1394,35 @@
       ]
     },
     {
+      "id": "Henry_Turner_vs_Tyrone_McKenna",
+      "sport_title": "Boxing",
+      "home_team": "Henry Turner",
+      "away_team": "Tyrone McKenna",
+      "commence_time": "2026-12-19T18:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-19T19:40:25.113Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Henry Turner",
+                  "price": -1614
+                },
+                {
+                  "name": "Tyrone McKenna",
+                  "price": 886
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "Amanda_Serrano_vs_Skye_Falzon",
       "sport_title": "Boxing",
       "home_team": "Amanda Serrano",
@@ -1597,7 +1432,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -1630,7 +1465,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -1654,7 +1489,7 @@
         {
           "key": "betrivers",
           "title": "Betrivers",
-          "last_update": "2026-12-19T15:59:20.585Z",
+          "last_update": "2026-12-19T19:40:01.510Z",
           "markets": [
             {
               "key": "h2h",
@@ -1683,7 +1518,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -1716,7 +1551,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
@@ -1749,7 +1584,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-19T15:59:12.934Z",
+          "last_update": "2026-12-19T19:40:19.249Z",
           "markets": [
             {
               "key": "h2h",
