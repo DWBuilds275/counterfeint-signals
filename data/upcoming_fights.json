@@ -1,6 +1,35 @@
 {
-  "timestamp": "2026-12-21T01:25:53.845249",
+  "timestamp": "2026-12-21T07:37:07.277527",
   "events": [
+    {
+      "id": "Mizuki_Hiruta_vs_Stephanie_Silva",
+      "sport_title": "Boxing",
+      "home_team": "Mizuki Hiruta",
+      "away_team": "Stephanie Silva",
+      "commence_time": "2026-12-24T13:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-12-21T07:36:57.368Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Mizuki Hiruta",
+                  "price": -2800
+                },
+                {
+                  "name": "Stephanie Silva",
+                  "price": 1100
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "Skye_Nicolson_vs_Narymane_Benloucif",
       "sport_title": "Boxing",
@@ -11,7 +40,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-21T01:25:43.530Z",
+          "last_update": "2026-12-21T07:36:57.368Z",
           "markets": [
             {
               "key": "h2h",
@@ -40,7 +69,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-21T01:25:43.530Z",
+          "last_update": "2026-12-21T07:36:57.368Z",
           "markets": [
             {
               "key": "h2h",
@@ -60,216 +89,16 @@
       ]
     },
     {
-      "id": "Mizuki_Hiruta_vs_Stephanie_Silva",
-      "sport_title": "Boxing",
-      "home_team": "Mizuki Hiruta",
-      "away_team": "Stephanie Silva",
-      "commence_time": "2026-12-24T14:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "last_update": "2026-12-21T01:25:43.530Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Mizuki Hiruta",
-                  "price": -2800
-                },
-                {
-                  "name": "Stephanie Silva",
-                  "price": 1100
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "Alistair_Overeem_vs_Jimi_Manuwa",
-      "sport_title": "Boxing",
-      "home_team": "Alistair Overeem",
-      "away_team": "Jimi Manuwa",
-      "commence_time": "2026-12-24T18:30:00.000Z",
-      "bookmakers": [
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "last_update": "2026-12-21T01:25:43.530Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Alistair Overeem",
-                  "price": -300
-                },
-                {
-                  "name": "Jimi Manuwa",
-                  "price": 220
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-12-21T01:25:33.248Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Alistair Overeem",
-                  "price": -270
-                },
-                {
-                  "name": "Jimi Manuwa",
-                  "price": 219
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "Chantelle_Cameron_vs_Mikaela_Mayer",
-      "sport_title": "Boxing",
-      "home_team": "Chantelle Cameron",
-      "away_team": "Mikaela Mayer",
-      "commence_time": "2026-12-24T19:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "last_update": "2026-12-21T01:25:43.530Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Chantelle Cameron",
-                  "price": -230
-                },
-                {
-                  "name": "Mikaela Mayer",
-                  "price": 175
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-12-21T01:25:33.248Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Chantelle Cameron",
-                  "price": -222
-                },
-                {
-                  "name": "Mikaela Mayer",
-                  "price": 182
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-12-21T01:25:50.920Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Chantelle Cameron",
-                  "price": -265
-                },
-                {
-                  "name": "X",
-                  "price": 1400
-                },
-                {
-                  "name": "Mikaela Mayer",
-                  "price": 220
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betrivers",
-          "title": "Betrivers",
-          "last_update": "2026-12-21T01:24:22.167Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Chantelle Cameron",
-                  "price": -286
-                },
-                {
-                  "name": "Mikaela Mayer",
-                  "price": 210
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "Tammara_Thibeault_vs_Melinda_Watpool",
-      "sport_title": "Boxing",
-      "home_team": "Tammara Thibeault",
-      "away_team": "Melinda Watpool",
-      "commence_time": "2026-12-24T19:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "last_update": "2026-12-21T01:25:43.530Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Tammara Thibeault",
-                  "price": -2000
-                },
-                {
-                  "name": "Melinda Watpool",
-                  "price": 900
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "Jahmal_Harvey_vs_Craig_Morgan",
       "sport_title": "Boxing",
       "home_team": "Jahmal Harvey",
       "away_team": "Craig Morgan",
-      "commence_time": "2026-12-24T19:30:00.000Z",
+      "commence_time": "2026-12-24T15:45:00.000Z",
       "bookmakers": [
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-21T01:25:43.530Z",
+          "last_update": "2026-12-21T07:36:57.368Z",
           "markets": [
             {
               "key": "h2h",
@@ -289,7 +118,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-21T01:25:50.920Z",
+          "last_update": "2026-12-21T07:36:54.121Z",
           "markets": [
             {
               "key": "h2h",
@@ -313,27 +142,27 @@
       ]
     },
     {
-      "id": "Jake_Paul_vs_Cedric_Doumbe",
+      "id": "Alistair_Overeem_vs_Jimi_Manuwa",
       "sport_title": "Boxing",
-      "home_team": "Jake Paul",
-      "away_team": "Cedric Doumbe",
-      "commence_time": "2026-12-25T01:00:00.000Z",
+      "home_team": "Alistair Overeem",
+      "away_team": "Jimi Manuwa",
+      "commence_time": "2026-12-24T16:30:00.000Z",
       "bookmakers": [
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-21T01:25:43.530Z",
+          "last_update": "2026-12-21T07:36:57.368Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Jake Paul",
-                  "price": -285
+                  "name": "Alistair Overeem",
+                  "price": -300
                 },
                 {
-                  "name": "Cedric Doumbe",
-                  "price": 210
+                  "name": "Jimi Manuwa",
+                  "price": 220
                 }
               ]
             }
@@ -342,18 +171,96 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-21T01:25:33.248Z",
+          "last_update": "2026-12-21T07:36:53.968Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Jake Paul",
-                  "price": -245
+                  "name": "Alistair Overeem",
+                  "price": -270
                 },
                 {
-                  "name": "Cedric Doumbe",
-                  "price": 205
+                  "name": "Jimi Manuwa",
+                  "price": 219
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Tammara_Thibeault_vs_Melinda_Watpool",
+      "sport_title": "Boxing",
+      "home_team": "Tammara Thibeault",
+      "away_team": "Melinda Watpool",
+      "commence_time": "2026-12-24T16:30:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-12-21T07:36:57.368Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Tammara Thibeault",
+                  "price": -2000
+                },
+                {
+                  "name": "Melinda Watpool",
+                  "price": 900
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Chantelle_Cameron_vs_Mikaela_Mayer",
+      "sport_title": "Boxing",
+      "home_team": "Chantelle Cameron",
+      "away_team": "Mikaela Mayer",
+      "commence_time": "2026-12-24T19:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-12-21T07:36:57.368Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Chantelle Cameron",
+                  "price": -230
+                },
+                {
+                  "name": "Mikaela Mayer",
+                  "price": 175
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-21T07:36:53.968Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Chantelle Cameron",
+                  "price": -222
+                },
+                {
+                  "name": "Mikaela Mayer",
+                  "price": 182
                 }
               ]
             }
@@ -362,7 +269,100 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-21T01:25:50.920Z",
+          "last_update": "2026-12-21T07:36:54.121Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Chantelle Cameron",
+                  "price": -265
+                },
+                {
+                  "name": "X",
+                  "price": 1400
+                },
+                {
+                  "name": "Mikaela Mayer",
+                  "price": 220
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betrivers",
+          "title": "Betrivers",
+          "last_update": "2026-12-21T07:36:20.710Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Chantelle Cameron",
+                  "price": -286
+                },
+                {
+                  "name": "Mikaela Mayer",
+                  "price": 210
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Jake_Paul_vs_Cedric_Doumbe",
+      "sport_title": "Boxing",
+      "home_team": "Jake Paul",
+      "away_team": "Cedric Doumbe",
+      "commence_time": "2026-12-24T21:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-12-21T07:36:57.368Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Jake Paul",
+                  "price": -300
+                },
+                {
+                  "name": "Cedric Doumbe",
+                  "price": 220
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-21T07:36:53.968Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Jake Paul",
+                  "price": -269
+                },
+                {
+                  "name": "Cedric Doumbe",
+                  "price": 223
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-21T07:36:54.121Z",
           "markets": [
             {
               "key": "h2h",
@@ -395,7 +395,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-21T01:25:43.530Z",
+          "last_update": "2026-12-21T07:36:57.368Z",
           "markets": [
             {
               "key": "h2h",
@@ -424,7 +424,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-21T01:25:43.530Z",
+          "last_update": "2026-12-21T07:36:57.368Z",
           "markets": [
             {
               "key": "h2h",
@@ -453,7 +453,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-21T01:25:33.248Z",
+          "last_update": "2026-12-21T07:36:53.968Z",
           "markets": [
             {
               "key": "h2h",
@@ -473,35 +473,6 @@
       ]
     },
     {
-      "id": "Samuel_Takyi_vs_Reece_Bellotti",
-      "sport_title": "Boxing",
-      "home_team": "Samuel Takyi",
-      "away_team": "Reece Bellotti",
-      "commence_time": "2026-12-20T18:30:00.000Z",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-12-21T01:25:33.248Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Samuel Takyi",
-                  "price": -330
-                },
-                {
-                  "name": "Reece Bellotti",
-                  "price": 263
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "Amanda_Serrano_vs_Skye_Falzon",
       "sport_title": "Boxing",
       "home_team": "Amanda Serrano",
@@ -511,7 +482,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-21T01:25:50.920Z",
+          "last_update": "2026-12-21T07:36:54.121Z",
           "markets": [
             {
               "key": "h2h",
@@ -544,7 +515,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-21T01:25:50.920Z",
+          "last_update": "2026-12-21T07:36:54.121Z",
           "markets": [
             {
               "key": "h2h",
@@ -568,7 +539,7 @@
         {
           "key": "betrivers",
           "title": "Betrivers",
-          "last_update": "2026-12-21T01:24:22.167Z",
+          "last_update": "2026-12-21T07:36:20.710Z",
           "markets": [
             {
               "key": "h2h",
@@ -597,7 +568,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-21T01:25:50.920Z",
+          "last_update": "2026-12-21T07:36:54.121Z",
           "markets": [
             {
               "key": "h2h",
@@ -630,7 +601,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-21T01:25:50.920Z",
+          "last_update": "2026-12-21T07:36:54.121Z",
           "markets": [
             {
               "key": "h2h",
@@ -663,7 +634,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-21T01:25:50.920Z",
+          "last_update": "2026-12-21T07:36:54.121Z",
           "markets": [
             {
               "key": "h2h",
