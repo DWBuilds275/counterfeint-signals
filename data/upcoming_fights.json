@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T13:35:06.088295",
+  "timestamp": "2026-12-26T18:36:48.055860",
   "events": [
     {
       "id": "Ryan_Garner_vs_Jazza_Dickens",
@@ -11,7 +11,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-26T13:34:51.992Z",
+          "last_update": "2026-12-26T18:36:45.860Z",
           "markets": [
             {
               "key": "h2h",
@@ -40,7 +40,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-26T13:34:51.992Z",
+          "last_update": "2026-12-26T18:36:45.860Z",
           "markets": [
             {
               "key": "h2h",
@@ -52,6 +52,30 @@
                 {
                   "name": "Teofimo Lopez",
                   "price": 225
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-26T18:36:34.318Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Ryan Garcia",
+                  "price": -335
+                },
+                {
+                  "name": "X",
+                  "price": 1800
+                },
+                {
+                  "name": "Teofimo Lopez",
+                  "price": 260
                 }
               ]
             }
@@ -69,7 +93,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-26T13:34:48.149Z",
+          "last_update": "2026-12-26T18:36:34.318Z",
           "markets": [
             {
               "key": "h2h",
@@ -102,7 +126,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-26T13:34:48.149Z",
+          "last_update": "2026-12-26T18:36:34.318Z",
           "markets": [
             {
               "key": "h2h",
@@ -126,7 +150,7 @@
         {
           "key": "betrivers",
           "title": "Betrivers",
-          "last_update": "2026-12-26T13:33:14.619Z",
+          "last_update": "2026-12-26T18:36:25.134Z",
           "markets": [
             {
               "key": "h2h",
@@ -146,6 +170,39 @@
       ]
     },
     {
+      "id": "Arnold_Barboza_Jr_vs_Oscar_Duarte",
+      "sport_title": "Boxing",
+      "home_team": "Arnold Barboza Jr",
+      "away_team": "Oscar Duarte",
+      "commence_time": "2027-01-23T22:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-26T18:36:34.318Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Arnold Barboza Jr",
+                  "price": -175
+                },
+                {
+                  "name": "X",
+                  "price": 1800
+                },
+                {
+                  "name": "Oscar Duarte",
+                  "price": 140
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "Daniel_Dubois_vs_Joseph_Parker",
       "sport_title": "Boxing",
       "home_team": "Daniel Dubois",
@@ -155,7 +212,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-26T13:34:48.149Z",
+          "last_update": "2026-12-26T18:36:34.318Z",
           "markets": [
             {
               "key": "h2h",
@@ -188,7 +245,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-26T13:34:48.149Z",
+          "last_update": "2026-12-26T18:36:34.318Z",
           "markets": [
             {
               "key": "h2h",
@@ -221,7 +278,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-26T13:34:48.149Z",
+          "last_update": "2026-12-26T18:36:34.318Z",
           "markets": [
             {
               "key": "h2h",
