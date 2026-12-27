@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T02:12:19.323494",
+  "timestamp": "2026-12-27T09:09:51.013697",
   "events": [
     {
       "id": "Ryan_Garner_vs_Jazza_Dickens",
@@ -11,7 +11,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-27T02:12:10.031Z",
+          "last_update": "2026-12-27T09:09:41.491Z",
           "markets": [
             {
               "key": "h2h",
@@ -31,27 +31,27 @@
       ]
     },
     {
-      "id": "Ryan_Garcia_vs_Teofimo_Lopez",
+      "id": "Amanda_Serrano_vs_Skye_Falzon",
       "sport_title": "Boxing",
-      "home_team": "Ryan Garcia",
-      "away_team": "Teofimo Lopez",
-      "commence_time": "2027-02-07T05:00:00.000Z",
+      "home_team": "Amanda Serrano",
+      "away_team": "Skye Falzon",
+      "commence_time": "2027-01-10T03:30:00.000Z",
       "bookmakers": [
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-27T02:12:10.031Z",
+          "last_update": "2026-12-27T09:09:41.491Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Ryan Garcia",
-                  "price": -310
+                  "name": "Amanda Serrano",
+                  "price": -5000
                 },
                 {
-                  "name": "Teofimo Lopez",
-                  "price": 225
+                  "name": "Skye Falzon",
+                  "price": 1200
                 }
               ]
             }
@@ -60,40 +60,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-27T02:12:02.022Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Ryan Garcia",
-                  "price": -335
-                },
-                {
-                  "name": "X",
-                  "price": 1800
-                },
-                {
-                  "name": "Teofimo Lopez",
-                  "price": 260
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "Amanda_Serrano_vs_Skye_Falzon",
-      "sport_title": "Boxing",
-      "home_team": "Amanda Serrano",
-      "away_team": "Skye Falzon",
-      "commence_time": "2027-01-09T22:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-12-27T02:12:02.022Z",
+          "last_update": "2026-12-27T09:09:36.208Z",
           "markets": [
             {
               "key": "h2h",
@@ -117,6 +84,59 @@
       ]
     },
     {
+      "id": "Ryan_Garcia_vs_Teofimo_Lopez",
+      "sport_title": "Boxing",
+      "home_team": "Ryan Garcia",
+      "away_team": "Teofimo Lopez",
+      "commence_time": "2027-02-07T05:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-12-27T09:09:41.491Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Ryan Garcia",
+                  "price": -310
+                },
+                {
+                  "name": "Teofimo Lopez",
+                  "price": 225
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-27T09:09:36.208Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Ryan Garcia",
+                  "price": -335
+                },
+                {
+                  "name": "X",
+                  "price": 1800
+                },
+                {
+                  "name": "Teofimo Lopez",
+                  "price": 260
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "Jacob_Bank_vs_Janibek_Alimkhanuly",
       "sport_title": "Boxing",
       "home_team": "Jacob Bank",
@@ -126,7 +146,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-27T02:12:02.022Z",
+          "last_update": "2026-12-27T09:09:36.208Z",
           "markets": [
             {
               "key": "h2h",
@@ -150,7 +170,7 @@
         {
           "key": "betrivers",
           "title": "Betrivers",
-          "last_update": "2026-12-27T02:11:31.119Z",
+          "last_update": "2026-12-27T09:09:31.818Z",
           "markets": [
             {
               "key": "h2h",
@@ -179,7 +199,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-27T02:12:02.022Z",
+          "last_update": "2026-12-27T09:09:36.208Z",
           "markets": [
             {
               "key": "h2h",
@@ -212,7 +232,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-27T02:12:02.022Z",
+          "last_update": "2026-12-27T09:09:36.208Z",
           "markets": [
             {
               "key": "h2h",
@@ -245,7 +265,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-27T02:12:02.022Z",
+          "last_update": "2026-12-27T09:09:36.208Z",
           "markets": [
             {
               "key": "h2h",
@@ -278,7 +298,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-27T02:12:02.022Z",
+          "last_update": "2026-12-27T09:09:36.208Z",
           "markets": [
             {
               "key": "h2h",
