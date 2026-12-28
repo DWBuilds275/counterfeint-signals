@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T07:40:31.506866",
+  "timestamp": "2026-12-28T18:28:04.647683",
   "events": [
     {
       "id": "Ryan_Garner_vs_Jazza_Dickens",
@@ -11,7 +11,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-28T07:40:28.638Z",
+          "last_update": "2026-12-28T18:27:52.336Z",
           "markets": [
             {
               "key": "h2h",
@@ -40,7 +40,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-28T07:40:28.638Z",
+          "last_update": "2026-12-28T18:27:52.336Z",
           "markets": [
             {
               "key": "h2h",
@@ -60,7 +60,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-28T07:40:21.045Z",
+          "last_update": "2026-12-28T18:27:58.746Z",
           "markets": [
             {
               "key": "h2h",
@@ -93,7 +93,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-28T07:40:28.638Z",
+          "last_update": "2026-12-28T18:27:52.336Z",
           "markets": [
             {
               "key": "h2h",
@@ -113,7 +113,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-28T07:40:21.045Z",
+          "last_update": "2026-12-28T18:27:58.746Z",
           "markets": [
             {
               "key": "h2h",
@@ -146,7 +146,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-28T07:40:21.045Z",
+          "last_update": "2026-12-28T18:27:58.746Z",
           "markets": [
             {
               "key": "h2h",
@@ -170,7 +170,7 @@
         {
           "key": "betrivers",
           "title": "Betrivers",
-          "last_update": "2026-12-28T07:40:24.249Z",
+          "last_update": "2026-12-28T18:26:44.908Z",
           "markets": [
             {
               "key": "h2h",
@@ -199,7 +199,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-28T07:40:21.045Z",
+          "last_update": "2026-12-28T18:27:58.746Z",
           "markets": [
             {
               "key": "h2h",
@@ -223,6 +223,72 @@
       ]
     },
     {
+      "id": "Albert_Gonzalez_vs_Sebastian_Hernandez",
+      "sport_title": "Boxing",
+      "home_team": "Albert Gonzalez",
+      "away_team": "Sebastian Hernandez",
+      "commence_time": "2027-01-30T22:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-28T18:27:58.746Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Albert Gonzalez",
+                  "price": -420
+                },
+                {
+                  "name": "X",
+                  "price": 1800
+                },
+                {
+                  "name": "Sebastian Hernandez",
+                  "price": 325
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Lindolfo_Delgado_vs_Athur_Biyarslanov",
+      "sport_title": "Boxing",
+      "home_team": "Lindolfo Delgado",
+      "away_team": "Athur Biyarslanov",
+      "commence_time": "2027-01-30T22:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-28T18:27:58.746Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Lindolfo Delgado",
+                  "price": 145
+                },
+                {
+                  "name": "X",
+                  "price": 1500
+                },
+                {
+                  "name": "Athur Biyarslanov",
+                  "price": -175
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "Daniel_Dubois_vs_Joseph_Parker",
       "sport_title": "Boxing",
       "home_team": "Daniel Dubois",
@@ -232,7 +298,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-28T07:40:21.045Z",
+          "last_update": "2026-12-28T18:27:58.746Z",
           "markets": [
             {
               "key": "h2h",
@@ -256,6 +322,171 @@
       ]
     },
     {
+      "id": "Harlem_Eubank_vs_Greg_Outlaw",
+      "sport_title": "Boxing",
+      "home_team": "Harlem Eubank",
+      "away_team": "Greg Outlaw",
+      "commence_time": "2027-02-05T19:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-28T18:27:58.746Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Harlem Eubank",
+                  "price": -910
+                },
+                {
+                  "name": "X",
+                  "price": 2200
+                },
+                {
+                  "name": "Greg Outlaw",
+                  "price": 650
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Moses_Itauma_vs_Arslanbek_Makhmudov",
+      "sport_title": "Boxing",
+      "home_team": "Moses Itauma",
+      "away_team": "Arslanbek Makhmudov",
+      "commence_time": "2027-02-06T17:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-28T18:27:58.746Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Moses Itauma",
+                  "price": -1667
+                },
+                {
+                  "name": "X",
+                  "price": 2400
+                },
+                {
+                  "name": "Arslanbek Makhmudov",
+                  "price": 700
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Constantin_Ursu_vs_Ben_Crocker",
+      "sport_title": "Boxing",
+      "home_team": "Constantin Ursu",
+      "away_team": "Ben Crocker",
+      "commence_time": "2027-02-06T19:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-28T18:27:58.746Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Constantin Ursu",
+                  "price": -625
+                },
+                {
+                  "name": "X",
+                  "price": 2400
+                },
+                {
+                  "name": "Ben Crocker",
+                  "price": 430
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Jono_Carroll_vs_Royston_Barney_Smith",
+      "sport_title": "Boxing",
+      "home_team": "Jono Carroll",
+      "away_team": "Royston Barney Smith",
+      "commence_time": "2027-02-06T20:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-28T18:27:58.746Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Jono Carroll",
+                  "price": 600
+                },
+                {
+                  "name": "X",
+                  "price": 2400
+                },
+                {
+                  "name": "Royston Barney Smith",
+                  "price": -835
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Hamzah_Sheeraz_vs_Shakiel_Thompson",
+      "sport_title": "Boxing",
+      "home_team": "Hamzah Sheeraz",
+      "away_team": "Shakiel Thompson",
+      "commence_time": "2027-02-06T21:15:00.000Z",
+      "bookmakers": [
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-28T18:27:58.746Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hamzah Sheeraz",
+                  "price": -835
+                },
+                {
+                  "name": "X",
+                  "price": 2400
+                },
+                {
+                  "name": "Shakiel Thompson",
+                  "price": 600
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "Caroline_Dubois_vs_Stephanie_Han",
       "sport_title": "Boxing",
       "home_team": "Caroline Dubois",
@@ -265,7 +496,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-28T07:40:21.045Z",
+          "last_update": "2026-12-28T18:27:58.746Z",
           "markets": [
             {
               "key": "h2h",
@@ -298,7 +529,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-28T07:40:21.045Z",
+          "last_update": "2026-12-28T18:27:58.746Z",
           "markets": [
             {
               "key": "h2h",
@@ -314,6 +545,39 @@
                 {
                   "name": "Josh Kelly",
                   "price": 900
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Bruce_Carrington_vs_Naoya_Inoue",
+      "sport_title": "Boxing",
+      "home_team": "Bruce Carrington",
+      "away_team": "Naoya Inoue",
+      "commence_time": "2027-03-09T03:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-28T18:27:58.746Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Bruce Carrington",
+                  "price": 650
+                },
+                {
+                  "name": "X",
+                  "price": 2400
+                },
+                {
+                  "name": "Naoya Inoue",
+                  "price": -910
                 }
               ]
             }
