@@ -1,248 +1,28 @@
 {
-  "timestamp": "2026-12-31T00:16:45.220819",
+  "timestamp": "2026-12-31T07:00:59.804132",
   "events": [
-    {
-      "id": "Masataka_Taniguchi_vs_Erick_Rosa_Pacheco",
-      "sport_title": "Boxing",
-      "home_team": "Masataka Taniguchi",
-      "away_team": "Erick Rosa Pacheco",
-      "commence_time": "2026-12-31T07:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Masataka Taniguchi",
-                  "price": -526
-                },
-                {
-                  "name": "Erick Rosa Pacheco",
-                  "price": 340
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-12-31T00:16:41.116Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Masataka Taniguchi",
-                  "price": -451
-                },
-                {
-                  "name": "Erick Rosa Pacheco",
-                  "price": 345
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "Yuga_Ozaki_vs_Arvin_Magramo",
-      "sport_title": "Boxing",
-      "home_team": "Yuga Ozaki",
-      "away_team": "Arvin Magramo",
-      "commence_time": "2026-12-31T07:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Yuga Ozaki",
-                  "price": -2000
-                },
-                {
-                  "name": "Arvin Magramo",
-                  "price": 900
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-12-31T00:16:41.116Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Yuga Ozaki",
-                  "price": -1426
-                },
-                {
-                  "name": "Arvin Magramo",
-                  "price": 821
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "Yukinori_Oguni_vs_Alex_Santisima_Jr",
-      "sport_title": "Boxing",
-      "home_team": "Yukinori Oguni",
-      "away_team": "Alex Santisima Jr",
-      "commence_time": "2026-12-31T07:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Yukinori Oguni",
-                  "price": 140
-                },
-                {
-                  "name": "Alex Santisima Jr",
-                  "price": -185
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-12-31T00:16:41.116Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Yukinori Oguni",
-                  "price": 124
-                },
-                {
-                  "name": "Alex Santisima Jr",
-                  "price": -148
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "Daiya_Kira_vs_Jean_Carlos_Vargas",
-      "sport_title": "Boxing",
-      "home_team": "Daiya Kira",
-      "away_team": "Jean Carlos Vargas",
-      "commence_time": "2026-12-31T08:00:00.000Z",
-      "bookmakers": [
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Daiya Kira",
-                  "price": -2800
-                },
-                {
-                  "name": "Jean Carlos Vargas",
-                  "price": 1100
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-12-31T00:16:41.116Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Daiya Kira",
-                  "price": -1874
-                },
-                {
-                  "name": "Jean Carlos Vargas",
-                  "price": 967
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-12-31T00:16:39.927Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Daiya Kira",
-                  "price": -2000
-                },
-                {
-                  "name": "X",
-                  "price": 2400
-                },
-                {
-                  "name": "Jean Carlos Vargas",
-                  "price": 750
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "Kazuto_Ioka_vs_Reymart_Gaballo",
       "sport_title": "Boxing",
       "home_team": "Kazuto Ioka",
       "away_team": "Reymart Gaballo",
-      "commence_time": "2026-12-31T09:00:00.000Z",
+      "commence_time": "2026-12-31T07:00:00.000Z",
       "bookmakers": [
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
+          "last_update": "2026-12-31T07:00:51.559Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Kazuto Ioka",
-                  "price": -260
+                  "price": -250
                 },
                 {
                   "name": "Reymart Gaballo",
-                  "price": 190
+                  "price": 185
                 }
               ]
             }
@@ -251,18 +31,18 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-31T00:16:41.116Z",
+          "last_update": "2026-12-31T07:00:56.067Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Kazuto Ioka",
-                  "price": -239
+                  "price": -248
                 },
                 {
                   "name": "Reymart Gaballo",
-                  "price": 196
+                  "price": 202
                 }
               ]
             }
@@ -280,7 +60,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
+          "last_update": "2026-12-31T07:00:51.559Z",
           "markets": [
             {
               "key": "h2h",
@@ -300,7 +80,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-31T00:16:39.927Z",
+          "last_update": "2026-12-31T07:00:52.487Z",
           "markets": [
             {
               "key": "h2h",
@@ -333,7 +113,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
+          "last_update": "2026-12-31T07:00:51.559Z",
           "markets": [
             {
               "key": "h2h",
@@ -353,7 +133,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-31T00:16:39.927Z",
+          "last_update": "2026-12-31T07:00:52.487Z",
           "markets": [
             {
               "key": "h2h",
@@ -377,7 +157,7 @@
         {
           "key": "betrivers",
           "title": "Betrivers",
-          "last_update": "2026-12-31T00:15:45.510Z",
+          "last_update": "2026-12-31T06:59:21.409Z",
           "markets": [
             {
               "key": "h2h",
@@ -406,7 +186,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
+          "last_update": "2026-12-31T07:00:51.559Z",
           "markets": [
             {
               "key": "h2h",
@@ -426,7 +206,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-31T00:16:39.927Z",
+          "last_update": "2026-12-31T07:00:52.487Z",
           "markets": [
             {
               "key": "h2h",
@@ -459,7 +239,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
+          "last_update": "2026-12-31T07:00:51.559Z",
           "markets": [
             {
               "key": "h2h",
@@ -479,7 +259,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-31T00:16:39.927Z",
+          "last_update": "2026-12-31T07:00:52.487Z",
           "markets": [
             {
               "key": "h2h",
@@ -512,7 +292,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
+          "last_update": "2026-12-31T07:00:51.559Z",
           "markets": [
             {
               "key": "h2h",
@@ -532,7 +312,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-31T00:16:39.927Z",
+          "last_update": "2026-12-31T07:00:52.487Z",
           "markets": [
             {
               "key": "h2h",
@@ -565,7 +345,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
+          "last_update": "2026-12-31T07:00:51.559Z",
           "markets": [
             {
               "key": "h2h",
@@ -585,7 +365,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-31T00:16:39.927Z",
+          "last_update": "2026-12-31T07:00:52.487Z",
           "markets": [
             {
               "key": "h2h",
@@ -618,7 +398,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
+          "last_update": "2026-12-31T07:00:51.559Z",
           "markets": [
             {
               "key": "h2h",
@@ -638,7 +418,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-31T00:16:39.927Z",
+          "last_update": "2026-12-31T07:00:52.487Z",
           "markets": [
             {
               "key": "h2h",
@@ -671,7 +451,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
+          "last_update": "2026-12-31T07:00:51.559Z",
           "markets": [
             {
               "key": "h2h",
@@ -691,7 +471,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-31T00:16:39.927Z",
+          "last_update": "2026-12-31T07:00:52.487Z",
           "markets": [
             {
               "key": "h2h",
@@ -724,7 +504,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
+          "last_update": "2026-12-31T07:00:51.559Z",
           "markets": [
             {
               "key": "h2h",
@@ -744,7 +524,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-31T00:16:39.927Z",
+          "last_update": "2026-12-31T07:00:52.487Z",
           "markets": [
             {
               "key": "h2h",
@@ -777,7 +557,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
+          "last_update": "2026-12-31T07:00:51.559Z",
           "markets": [
             {
               "key": "h2h",
@@ -797,7 +577,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-31T00:16:39.927Z",
+          "last_update": "2026-12-31T07:00:52.487Z",
           "markets": [
             {
               "key": "h2h",
@@ -830,7 +610,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
+          "last_update": "2026-12-31T07:00:51.559Z",
           "markets": [
             {
               "key": "h2h",
@@ -850,7 +630,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-31T00:16:39.927Z",
+          "last_update": "2026-12-31T07:00:52.487Z",
           "markets": [
             {
               "key": "h2h",
@@ -883,7 +663,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
+          "last_update": "2026-12-31T07:00:51.559Z",
           "markets": [
             {
               "key": "h2h",
@@ -903,7 +683,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-31T00:16:39.927Z",
+          "last_update": "2026-12-31T07:00:52.487Z",
           "markets": [
             {
               "key": "h2h",
@@ -936,7 +716,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
+          "last_update": "2026-12-31T07:00:51.559Z",
           "markets": [
             {
               "key": "h2h",
@@ -965,7 +745,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
+          "last_update": "2026-12-31T07:00:51.559Z",
           "markets": [
             {
               "key": "h2h",
@@ -985,14 +765,14 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-31T00:16:39.927Z",
+          "last_update": "2026-12-31T07:00:52.487Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Bruce Carrington",
-                  "price": 650
+                  "price": 500
                 },
                 {
                   "name": "X",
@@ -1000,7 +780,7 @@
                 },
                 {
                   "name": "Naoya Inoue",
-                  "price": -910
+                  "price": -715
                 }
               ]
             }
@@ -1018,7 +798,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-31T00:16:40.476Z",
+          "last_update": "2026-12-31T07:00:51.559Z",
           "markets": [
             {
               "key": "h2h",
@@ -1038,7 +818,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-31T00:16:39.927Z",
+          "last_update": "2026-12-31T07:00:52.487Z",
           "markets": [
             {
               "key": "h2h",
@@ -1062,6 +842,122 @@
       ]
     },
     {
+      "id": "Daiya_Kira_vs_Jean_Carlos_Vargas",
+      "sport_title": "Boxing",
+      "home_team": "Daiya Kira",
+      "away_team": "Jean Carlos Vargas",
+      "commence_time": "2026-12-31T07:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-31T07:00:56.067Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Daiya Kira",
+                  "price": -1913
+                },
+                {
+                  "name": "Jean Carlos Vargas",
+                  "price": 978
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Yuga_Ozaki_vs_Arvin_Magramo",
+      "sport_title": "Boxing",
+      "home_team": "Yuga Ozaki",
+      "away_team": "Arvin Magramo",
+      "commence_time": "2026-12-31T05:30:00.000Z",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-31T07:00:56.067Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Yuga Ozaki",
+                  "price": -2079
+                },
+                {
+                  "name": "Arvin Magramo",
+                  "price": 1024
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Masataka_Taniguchi_vs_Erick_Rosa",
+      "sport_title": "Boxing",
+      "home_team": "Masataka Taniguchi",
+      "away_team": "Erick Rosa",
+      "commence_time": "2026-12-31T05:30:00.000Z",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-31T07:00:56.067Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Masataka Taniguchi",
+                  "price": -386
+                },
+                {
+                  "name": "Erick Rosa",
+                  "price": 302
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Alex_Santisima_Jr_vs_Yukinori_Oguni",
+      "sport_title": "Boxing",
+      "home_team": "Alex Santisima Jr",
+      "away_team": "Yukinori Oguni",
+      "commence_time": "2026-12-31T05:30:00.000Z",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-31T07:00:56.067Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Alex Santisima Jr",
+                  "price": -162
+                },
+                {
+                  "name": "Yukinori Oguni",
+                  "price": 135
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "Constantin_Ursu_vs_Ben_Crocker",
       "sport_title": "Boxing",
       "home_team": "Constantin Ursu",
@@ -1071,7 +967,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-31T00:16:39.927Z",
+          "last_update": "2026-12-31T07:00:52.487Z",
           "markets": [
             {
               "key": "h2h",
