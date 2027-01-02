@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T04:54:05.312983",
+  "timestamp": "2027-01-02T11:55:43.448362",
   "events": [
     {
       "id": "Amanda_Serrano_vs_Skye_Falzon",
@@ -11,7 +11,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2027-01-02T04:53:58.285Z",
+          "last_update": "2027-01-02T11:55:33.898Z",
           "markets": [
             {
               "key": "h2h",
@@ -31,7 +31,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2027-01-02T04:53:58.322Z",
+          "last_update": "2027-01-02T11:55:30.731Z",
           "markets": [
             {
               "key": "h2h",
@@ -64,7 +64,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2027-01-02T04:53:58.285Z",
+          "last_update": "2027-01-02T11:55:33.898Z",
           "markets": [
             {
               "key": "h2h",
@@ -84,7 +84,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2027-01-02T04:53:58.322Z",
+          "last_update": "2027-01-02T11:55:30.731Z",
           "markets": [
             {
               "key": "h2h",
@@ -108,7 +108,7 @@
         {
           "key": "betrivers",
           "title": "Betrivers",
-          "last_update": "2027-01-02T04:52:20.888Z",
+          "last_update": "2027-01-02T11:54:27.965Z",
           "markets": [
             {
               "key": "h2h",
@@ -137,7 +137,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2027-01-02T04:53:58.285Z",
+          "last_update": "2027-01-02T11:55:33.898Z",
           "markets": [
             {
               "key": "h2h",
@@ -157,7 +157,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2027-01-02T04:53:58.322Z",
+          "last_update": "2027-01-02T11:55:30.731Z",
           "markets": [
             {
               "key": "h2h",
@@ -181,6 +181,35 @@
       ]
     },
     {
+      "id": "Edgar_Berlanga_vs_Connor_Coyle",
+      "sport_title": "Boxing",
+      "home_team": "Edgar Berlanga",
+      "away_team": "Connor Coyle",
+      "commence_time": "2027-01-30T04:00:00.000Z",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2027-01-02T11:55:33.898Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Edgar Berlanga",
+                  "price": -450
+                },
+                {
+                  "name": "Connor Coyle",
+                  "price": 300
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "Daniel_Dubois_vs_Joseph_Parker",
       "sport_title": "Boxing",
       "home_team": "Daniel Dubois",
@@ -190,7 +219,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2027-01-02T04:53:58.285Z",
+          "last_update": "2027-01-02T11:55:33.898Z",
           "markets": [
             {
               "key": "h2h",
@@ -210,7 +239,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2027-01-02T04:53:58.322Z",
+          "last_update": "2027-01-02T11:55:30.731Z",
           "markets": [
             {
               "key": "h2h",
@@ -243,7 +272,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2027-01-02T04:53:58.285Z",
+          "last_update": "2027-01-02T11:55:33.898Z",
           "markets": [
             {
               "key": "h2h",
@@ -263,7 +292,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2027-01-02T04:53:58.322Z",
+          "last_update": "2027-01-02T11:55:30.731Z",
           "markets": [
             {
               "key": "h2h",
@@ -296,7 +325,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2027-01-02T04:53:58.285Z",
+          "last_update": "2027-01-02T11:55:33.898Z",
           "markets": [
             {
               "key": "h2h",
@@ -316,7 +345,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2027-01-02T04:53:58.322Z",
+          "last_update": "2027-01-02T11:55:30.731Z",
           "markets": [
             {
               "key": "h2h",
@@ -349,7 +378,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2027-01-02T04:53:58.285Z",
+          "last_update": "2027-01-02T11:55:33.898Z",
           "markets": [
             {
               "key": "h2h",
@@ -369,7 +398,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2027-01-02T04:53:58.322Z",
+          "last_update": "2027-01-02T11:55:30.731Z",
           "markets": [
             {
               "key": "h2h",
@@ -402,7 +431,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2027-01-02T04:53:58.285Z",
+          "last_update": "2027-01-02T11:55:33.898Z",
           "markets": [
             {
               "key": "h2h",
@@ -422,7 +451,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2027-01-02T04:53:58.322Z",
+          "last_update": "2027-01-02T11:55:30.731Z",
           "markets": [
             {
               "key": "h2h",
@@ -455,7 +484,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2027-01-02T04:53:58.285Z",
+          "last_update": "2027-01-02T11:55:33.898Z",
           "markets": [
             {
               "key": "h2h",
@@ -475,7 +504,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2027-01-02T04:53:58.322Z",
+          "last_update": "2027-01-02T11:55:30.731Z",
           "markets": [
             {
               "key": "h2h",
@@ -508,7 +537,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2027-01-02T04:53:58.285Z",
+          "last_update": "2027-01-02T11:55:33.898Z",
           "markets": [
             {
               "key": "h2h",
@@ -528,7 +557,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2027-01-02T04:53:58.322Z",
+          "last_update": "2027-01-02T11:55:30.731Z",
           "markets": [
             {
               "key": "h2h",
@@ -561,7 +590,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2027-01-02T04:53:58.285Z",
+          "last_update": "2027-01-02T11:55:33.898Z",
           "markets": [
             {
               "key": "h2h",
@@ -581,7 +610,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2027-01-02T04:53:58.322Z",
+          "last_update": "2027-01-02T11:55:30.731Z",
           "markets": [
             {
               "key": "h2h",
@@ -614,7 +643,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2027-01-02T04:53:58.285Z",
+          "last_update": "2027-01-02T11:55:33.898Z",
           "markets": [
             {
               "key": "h2h",
@@ -634,7 +663,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2027-01-02T04:53:58.322Z",
+          "last_update": "2027-01-02T11:55:30.731Z",
           "markets": [
             {
               "key": "h2h",
@@ -667,7 +696,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2027-01-02T04:53:58.285Z",
+          "last_update": "2027-01-02T11:55:33.898Z",
           "markets": [
             {
               "key": "h2h",
@@ -696,7 +725,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2027-01-02T04:53:58.285Z",
+          "last_update": "2027-01-02T11:55:33.898Z",
           "markets": [
             {
               "key": "h2h",
@@ -716,7 +745,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2027-01-02T04:53:58.322Z",
+          "last_update": "2027-01-02T11:55:30.731Z",
           "markets": [
             {
               "key": "h2h",
@@ -749,7 +778,7 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2027-01-02T04:53:58.285Z",
+          "last_update": "2027-01-02T11:55:33.898Z",
           "markets": [
             {
               "key": "h2h",
@@ -769,7 +798,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2027-01-02T04:53:58.322Z",
+          "last_update": "2027-01-02T11:55:30.731Z",
           "markets": [
             {
               "key": "h2h",
@@ -802,7 +831,7 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2027-01-02T04:53:58.322Z",
+          "last_update": "2027-01-02T11:55:30.731Z",
           "markets": [
             {
               "key": "h2h",
